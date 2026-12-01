@@ -7,6 +7,11 @@ class Car:
         self.model = model
 
 
-mycar = Car("suzuki", "maruti")
+mycar = Car("Suzuki", "maruti")
 print(mycar.brand)
 print(mycar.model)
+
+
+my_new_car = Car("Tata", "nexon")
+print(my_new_car.brand)
+print(my_new_car.model)
