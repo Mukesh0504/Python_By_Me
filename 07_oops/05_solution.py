@@ -1,4 +1,4 @@
-# Problem: Modify the Car class to encapsulate the brand attribute, making it private, and provide a getter method for it.
+# Problem: Demonstrate polymorphism by defining a method fuel_type in both Car and ElectricCar classes, but with different behaviors.
 
 
 class Car:
@@ -12,22 +12,21 @@ class Car:
     def get_brand(self):
         return self.__brand
 
+    def fuel_type(self):
+        return "Petrol or Diesel"
+
 
 class ElectricCar(Car):
     def __init__(self, brand, model, battery_size):
         super().__init__(brand, model)
         self.battery_size = battery_size
 
+    def fuel_type(self):
+        return "Electric charge"
+
 
 new_car = Car("Maruti", "Suzuki")
-# print(new_car.__brand)
-print(new_car.display_name())
+print(new_car.fuel_type())
 
-
-elec_car = ElectricCar("Tesla", "Model S", "9000kwh")
-
-# print(elec_car.__brand)
-print(elec_car.model)
-print(elec_car.battery_size)
-print(elec_car.display_name())
-print(elec_car.get_brand())
+tesla_car = ElectricCar("Tesla", "Model S", "9000kwh")
+print(tesla_car.fuel_type())
