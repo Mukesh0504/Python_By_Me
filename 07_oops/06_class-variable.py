@@ -31,7 +31,7 @@ class ElectricCar(Car):
 
 new_car = Car("Maruti", "Suzuki")
 print(new_car.fuel_type())
-print(new_car.total_car)
+print(new_car.total_car)  # it treat as a intance vairable
 
 
 tesla_car = ElectricCar("Tesla", "Model S", "9000kwh")
