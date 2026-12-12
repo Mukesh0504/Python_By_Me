@@ -1,4 +1,4 @@
-# Problem: Add a static method to the Car class that returns a general description of a car.
+# Problem: Use a property decorator in the Car class to make the model attribute read-only.
 
 
 class Car:
