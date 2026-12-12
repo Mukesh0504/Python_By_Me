@@ -39,5 +39,5 @@ class ElectricCar(Car):
 new_car = Car("Maruti", "Suzuki")
 tesla_car = ElectricCar("Tesla", "Model S", "9000kwh")
 
-# new_car.model = "city"
+new_car.model = "city"
 print(new_car.model)  # we can call this with parenthesis because it is a property
