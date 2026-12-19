@@ -6,9 +6,11 @@ print(sys.getrefcount(num)) #it always shows a  random value
 num = 'mukesh'
 num = 10.5
 
-
 # NOTE:-
 # garbage collection does not removes the reference of num and string immedietly
+
+
+
 myListOne = [1,2,3]
 myListTwo =myListOne
 
